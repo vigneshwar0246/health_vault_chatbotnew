@@ -1,0 +1,41 @@
+.env
+.env.*
+node_modules/
+.ipynb_checkpoints/s
+
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment files
+.env
+.env.*
+
+# API Keys / Secrets
+secrets.py
+config.py
+
+# Data
+data/
+datasets/
+uploads/
+vectors/
+models/
+*.csv
+*.db
+*.sqlite
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS Files
+.DS_Store
+Thumbs.db

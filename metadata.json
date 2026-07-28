@@ -1,0 +1,6 @@
+{
+  "name": "Glassmorphic Health Assistant",
+  "description": "An interactive glassmorphism-styled AI health and wellness chat interface with real-time assistant responses, quick prompt presets, and biometric health utilities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
